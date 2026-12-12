@@ -1,0 +1,7 @@
+anthropic
+tavily-python
+yfinance
+pandas
+numpy
+python-dotenv
+pytest
